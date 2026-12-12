@@ -1,12 +1,17 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        int n = nums.size();
+        int maxi = 0, maxi2 = 0;
 
-        sort(nums.begin(), nums.end(), [](int &A, int &B) {
-            return abs(A) < abs(B);
-        });
+        for(auto &i : nums) {
+            int cur = abs(i);
 
-        return abs(1LL * nums[n - 1] * nums[n - 2] * 1e5);
+            if(cur > maxi) {
+                maxi2 = maxi;
+                maxi = cur;
+            } else if(cur > maxi2) maxi2 = cur;
+        }
+
+        return abs(1LL * maxi * maxi2 * 1e5);
     }
 };
