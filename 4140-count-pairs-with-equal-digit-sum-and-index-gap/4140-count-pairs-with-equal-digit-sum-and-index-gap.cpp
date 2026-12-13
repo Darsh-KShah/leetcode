@@ -20,14 +20,15 @@ public:
         long long cnt = 0;
 
         for(auto &i : mp) {
-            int m = i.second.size();
+            int m = i.second.size(), r = 0;
 
             for(int j = 0; j < m; j++) {
-                if(i.second[j] + d > i.second[m - 1]) break;
+                r = max(r, j + 1);
 
-                int idx = upper_bound(i.second.begin(), i.second.end(), i.second[j] + d - 1) - i.second.begin();
+                while(r < m && i.second[r] - i.second[j] < d) 
+                    r++;
 
-                cnt += m - idx;
+                cnt += m - r;
             }
         }
 
