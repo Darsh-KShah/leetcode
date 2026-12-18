@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Darsh-KShah/leetcode/tree/master/0045-jump-game-ii) |
 | [0056-merge-intervals](https://github.com/Darsh-KShah/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Darsh-KShah/leetcode/tree/master/0057-insert-interval) |
+| [0119-pascals-triangle-ii](https://github.com/Darsh-KShah/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0135-candy](https://github.com/Darsh-KShah/leetcode/tree/master/0135-candy) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Darsh-KShah/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/Darsh-KShah/leetcode/tree/master/1254-number-of-closed-islands) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Darsh-KShah/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/Darsh-KShah/leetcode/tree/master/0045-jump-game-ii) |
 | [0115-distinct-subsequences](https://github.com/Darsh-KShah/leetcode/tree/master/0115-distinct-subsequences) |
+| [0119-pascals-triangle-ii](https://github.com/Darsh-KShah/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Darsh-KShah/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Darsh-KShah/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Darsh-KShah/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
