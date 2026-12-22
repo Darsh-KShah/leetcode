@@ -8,11 +8,6 @@ public:
 
         sort(freq.begin(), freq.end());
 
-        int res = 0;
-
-        for(int i = 0; i < 26 - k; i++)
-            res += freq[i];
-
-        return res;
+        return accumulate(freq.begin(), freq.end() - k, 0);
     }
 };
