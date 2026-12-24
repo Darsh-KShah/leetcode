@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Darsh-KShah/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Darsh-KShah/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Darsh-KShah/leetcode/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/Darsh-KShah/leetcode/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/Darsh-KShah/leetcode/tree/master/0400-nth-digit) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Darsh-KShah/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Darsh-KShah/leetcode/tree/master/0836-rectangle-overlap) |
@@ -467,4 +468,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Darsh-KShah/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Darsh-KShah/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
