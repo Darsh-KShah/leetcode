@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Darsh-KShah/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Darsh-KShah/leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Darsh-KShah/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [4006-count-valid-prefixes](https://github.com/Darsh-KShah/leetcode/tree/master/4006-count-valid-prefixes) |
 | [4026-maximum-gap-between-stations](https://github.com/Darsh-KShah/leetcode/tree/master/4026-maximum-gap-between-stations) |
 ## Sliding Window
 |  |
@@ -472,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Darsh-KShah/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4006-count-valid-prefixes](https://github.com/Darsh-KShah/leetcode/tree/master/4006-count-valid-prefixes) |
 ## Brainteaser
 |  |
 | ------- |
