@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Darsh-KShah/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Darsh-KShah/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Darsh-KShah/leetcode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Darsh-KShah/leetcode/tree/master/0278-first-bad-version) |
 | [0400-nth-digit](https://github.com/Darsh-KShah/leetcode/tree/master/0400-nth-digit) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Darsh-KShah/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Darsh-KShah/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -491,4 +492,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Darsh-KShah/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Darsh-KShah/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
